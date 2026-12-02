@@ -3,7 +3,10 @@
 // plus the token handling that one doesn't need (every kbc-website call is
 // public; everything here except login needs a session).
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8091";
+// const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8091";
+const API_BASE_URL = import.meta.env.PROD
+  ? ""
+  : import.meta.env.VITE_API_BASE_URL || "http://localhost:8081";
 
 export class ApiError extends Error {
   status: number | string;
