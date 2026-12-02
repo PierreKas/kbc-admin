@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Georgia&display=swap");
+@import "tailwindcss";
+
+:root {
+  /* Kingdom Believers Church brand tokens - same identity as the public
+     site (kbc-website), reused here so the admin portal reads as the
+     same product, not a disconnected tool. */
+  --kbc-ink: #1c1917;
+  --kbc-sidebar: #111113;
+  --kbc-red: #dc2626;
+  --kbc-amber: #f59e0b;
+  --kbc-yellow: #fde047;
+  --kbc-white: #ffffff;
+  --kbc-gray-50: #fafaf9;
+  --kbc-gray-100: #f5f5f4;
+  --kbc-gray-200: #e7e5e4;
+  --kbc-gray-400: #a8a29e;
+  --kbc-gray-600: #57534e;
+  --kbc-gray-800: #292524;
+  --kbc-green: #16a34a;
+  --kbc-green-pale: #dcfce7;
+  --kbc-blue: #2563eb;
+  --kbc-blue-pale: #dbeafe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, sans-serif;
+  background: var(--kbc-gray-50);
+  color: var(--kbc-gray-800);
+}
+
+.font-display {
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--kbc-gray-200);
+  border-radius: 10px;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in-up {
+  animation: fade-in-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
